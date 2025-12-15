@@ -4,10 +4,12 @@ import react from '@vitejs/plugin-react'
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  // Configuração para GitHub Pages
-  // Se o repositório não estiver na raiz, descomente e ajuste o base:
-  // base: '/nome-do-repositorio/',
-  base: process.env.NODE_ENV === 'production' ? '/' : '/',
+  /**
+   * IMPORTANTE para GitHub Pages:
+   * Seu site está em: https://arthuranveres.github.io/workacfacilities/
+   * Então o base PRECISA ser exatamente '/workacfacilities/'.
+   */
+  base: '/workacfacilities/',
   build: {
     outDir: 'dist',
     assetsDir: 'assets',
