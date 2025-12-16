@@ -29,9 +29,9 @@ const BeforeAfter = () => {
       image: '/assets/images/before-after/equipamentos.jpg'
     },
     {
-      title: 'Escadas e Corredores',
+      title: 'Salão de Festas',
       description: 'Renovação completa com pintura e limpeza profissional',
-      image: '/assets/images/before-after/escadas.jpg'
+      image: '/assets/images/before-after/salao-de-festas.jpg'
     }
   ]
 

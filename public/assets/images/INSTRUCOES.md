@@ -39,7 +39,7 @@ Para cada serviço, adicione a foto correspondente:
 - **Pasta:** `public/assets/images/before-after/`
 - **Descrição:** Foto mostrando limpeza de elevadores, portas metálicas ou bebedouros (antes/depois)
 
-#### 📍 Escadas e Corredores
+#### 📍 Salão de Festas
 - **Arquivo:** `escadas.jpg`
 - **Pasta:** `public/assets/images/before-after/`
 - **Descrição:** Foto mostrando renovação de escadas/corredores (antes/depois)
