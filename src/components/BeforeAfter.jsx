@@ -2,36 +2,38 @@ import React from 'react'
 import './BeforeAfter.css'
 
 const BeforeAfter = () => {
+  const baseUrl = import.meta.env.BASE_URL
+  
   const results = [
     {
       title: 'Piscinas',
       description: 'Transformação completa de piscinas com limpeza profunda e rejuntamento',
-      image: '/assets/images/before-after/piscina.jpg'
+      image: `${baseUrl}assets/images/before-after/piscina.jpg`
     },
     {
       title: 'Pisos Industriais',
       description: 'Polimento profissional que transforma pisos opacos em superfícies brilhantes',
-      image: '/assets/images/before-after/pisos-industriais.jpg'
+      image: `${baseUrl}assets/images/before-after/pisos-industriais.jpg`
     },
     {
       title: 'Estacionamentos',
       description: 'Limpeza e polimento que restauram o brilho original dos pisos',
-      image: '/assets/images/before-after/estacionamento.jpg'
+      image: `${baseUrl}assets/images/before-after/estacionamento.jpg`
     },
     {
       title: 'Escritórios',
       description: 'Espaços comerciais impecáveis com limpeza especializada',
-      image: '/assets/images/before-after/escritorio.jpg'
+      image: `${baseUrl}assets/images/before-after/escritorio.jpg`
     },
     {
       title: 'Equipamentos',
       description: 'Restauração completa de elevadores, portas metálicas e bebedouros',
-      image: '/assets/images/before-after/equipamentos.jpg'
+      image: `${baseUrl}assets/images/before-after/equipamentos.jpg`
     },
     {
       title: 'Salão de Festas',
       description: 'Renovação completa com pintura e limpeza profissional',
-      image: '/assets/images/before-after/salao-de-festas.jpg'
+      image: `${baseUrl}assets/images/before-after/salao-de-festas.jpg`
     }
   ]
 
