@@ -27,7 +27,7 @@ const Header = () => {
         <div className="header-content">
           <div className="logo">
             <img 
-              src="/assets/images/logo/work-ac-facilities-logo.png" 
+              src={`${import.meta.env.BASE_URL}assets/images/logo/work-ac-facilities-logo.png`}
               alt="WORK AC FACILITIES Logo" 
               className="logo-image"
               onError={(e) => {
