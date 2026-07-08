@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import './Contact.css'
+import { buildWhatsappLink } from '../utils/whatsapp'
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -58,8 +59,9 @@ const Contact = () => {
             <div className="info-item">
               <span className="info-icon">📞</span>
               <div>
-                <h4>Telefone</h4>
+                <h4>WhatsApp / Telefone</h4>
                 <p>(92) 98248-2509</p>
+                <p>(92) 99403-5406</p>
               </div>
             </div>
             <div className="info-item">
@@ -77,6 +79,15 @@ const Contact = () => {
                 <p>Sábado: 8h às 12h</p>
               </div>
             </div>
+            <a
+              href={buildWhatsappLink()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-whatsapp contact-whatsapp-btn"
+            >
+              <span className="whatsapp-icon" aria-hidden="true">💬</span>
+              Falar no WhatsApp agora
+            </a>
           </div>
           <form className="contact-form" onSubmit={handleSubmit}>
             <div className="form-group">

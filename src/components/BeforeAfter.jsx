@@ -26,11 +26,6 @@ const BeforeAfter = () => {
       image: `${baseUrl}assets/images/before-after/escritorio.jpg`
     },
     {
-      title: 'Equipamentos',
-      description: 'Restauração completa de elevadores, portas metálicas e bebedouros',
-      image: `${baseUrl}assets/images/before-after/equipamentos.jpg`
-    },
-    {
       title: 'Salão de Festas',
       description: 'Renovação completa com pintura e limpeza profissional',
       image: `${baseUrl}assets/images/before-after/salao-de-festas.jpg`

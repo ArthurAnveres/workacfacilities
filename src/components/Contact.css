@@ -24,6 +24,12 @@
   margin-bottom: 2rem;
 }
 
+.contact-whatsapp-btn {
+  margin-top: 1rem;
+  width: 100%;
+  justify-content: center;
+}
+
 .info-item {
   display: flex;
   gap: 1.5rem;
